@@ -1,0 +1,20 @@
+# Pin ultralytics to a version that ships YOLO26
+ultralytics>=8.4.0
+
+# Computer vision (headless — no GUI needed on the Pi)
+opencv-python-headless>=4.9.0
+
+# GPIO access via libgpiod v2 (modern Linux GPIO interface)
+gpiod>=2.1.0
+
+# HTTP client for llama-server REST API (OpenAI-compatible)
+requests>=2.31.0
+
+# Web dashboard
+flask>=3.0.0
+
+# GPS serial reader (only needed when GPS_ENABLED=True and module is wired)
+pyserial>=3.5
+
+# numpy is pulled in by ultralytics/opencv but listed explicitly for clarity
+numpy>=1.26.0
